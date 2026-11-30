@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f8f1e4">
+  <title>Para Leticia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="flutuantes" id="flutuantes" aria-hidden="true"></div>
+
+  <div class="progresso" id="progresso" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <main>
+    <!-- Início: envelope -->
+    <section class="tela ativa" id="inicio">
+      <h1 class="manuscrito entra" data-texto="inicio.titulo"></h1>
+      <button class="envelope entra" id="envelope" type="button" aria-label="Abrir o envelope">
+        <span class="carta"><span>♥</span></span>
+        <span class="bolso"></span>
+        <span class="aba"></span>
+        <span class="selo">♥</span>
+      </button>
+      <p class="dica pisca entra" data-texto="inicio.dica"></p>
+    </section>
+
+    <!-- Tela 1: a curiosidade -->
+    <section class="tela" id="curiosidade">
+      <svg class="desenho entra" viewBox="0 0 120 110" aria-hidden="true">
+        <path pathLength="1" d="M60 98 C 20 72, 6 50, 14 30 C 22 10, 50 10, 60 34 C 70 10, 98 10, 106 30 C 114 50, 100 72, 60 98 Z"/>
+      </svg>
+      <h2 class="entra" data-texto="curiosidade.titulo"></h2>
+      <p class="entra" data-texto="curiosidade.texto"></p>
+      <button class="botao entra" type="button" data-ir="comeco" data-texto="curiosidade.botao"></button>
+    </section>
+
+    <!-- Tela 2: o começo -->
+    <section class="tela" id="comeco">
+      <p class="frase entra" data-texto="comeco.parte1"></p>
+      <div class="mensagem" id="mensagem" aria-hidden="true">
+        <span class="balao"><i></i><i></i><i></i></span>
+        <span class="sorriso">☺</span>
+      </div>
+      <p class="frase revela" id="parte2" data-texto="comeco.parte2"></p>
+      <button class="botao revela" type="button" data-ir="descobertas" data-texto="comeco.botao"></button>
+    </section>
+
+    <!-- Tela 3: pequenas descobertas -->
+    <section class="tela" id="descobertas">
+      <h2 class="entra" data-texto="descobertas.titulo"></h2>
+      <p class="dica entra" data-texto="descobertas.dica"></p>
+      <div class="cards" id="cards"></div>
+      <button class="botao entra" id="botaoFinal" type="button" data-ir="final" data-texto="descobertas.botao"></button>
+    </section>
+
+    <!-- Tela 4: a surpresa final -->
+    <section class="tela" id="final">
+      <div class="coracao" aria-hidden="true">❤</div>
+      <div class="carta-final" id="paragrafos"></div>
+      <p class="manuscrito assinatura revela" id="assinatura" data-texto="final.assinatura"></p>
+      <button class="botao suave revela" id="reiniciar" type="button" data-texto="final.botao"></button>
+    </section>
+  </main>
+
+  <noscript><p style="text-align:center;padding:2rem">Abra esta página em um navegador com JavaScript ativado.</p></noscript>
+
+  <script src="textos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
